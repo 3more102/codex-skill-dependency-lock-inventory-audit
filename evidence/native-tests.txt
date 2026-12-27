@@ -1,0 +1,49 @@
+test_bad_json (test_cli.AuditTests.test_bad_json) ... ok
+test_bad_unicode (test_cli.AuditTests.test_bad_unicode) ... ok
+test_blank_identity (test_cli.AuditTests.test_blank_identity) ... ok
+test_blank_request (test_cli.AuditTests.test_blank_request) ... ok
+test_case_sensitive_names (test_cli.AuditTests.test_case_sensitive_names) ... ok
+test_control_request (test_cli.AuditTests.test_control_request) ... ok
+test_declaration_duplicate (test_cli.AuditTests.test_declaration_duplicate) ... ok
+test_deterministic_repeat (test_cli.AuditTests.test_deterministic_repeat) ... ok
+test_duplicate_json_key (test_cli.AuditTests.test_duplicate_json_key) ... ok
+test_ecosystem_disambiguates_identity (test_cli.AuditTests.test_ecosystem_disambiguates_identity) ... ok
+test_empty_both_review (test_cli.AuditTests.test_empty_both_review) ... ok
+test_empty_expected_nonempty_actual_fail (test_cli.AuditTests.test_empty_expected_nonempty_actual_fail) ... ok
+test_empty_unresolved_declaration_fails (test_cli.AuditTests.test_empty_unresolved_declaration_fails) ... ok
+test_extra_field_rejected (test_cli.AuditTests.test_extra_field_rejected) ... ok
+test_installed_duplicate_same_version (test_cli.AuditTests.test_installed_duplicate_same_version) ... ok
+test_lock_duplicate_conflicting_version (test_cli.AuditTests.test_lock_duplicate_conflicting_version) ... ok
+test_lock_duplicate_same_version (test_cli.AuditTests.test_lock_duplicate_same_version) ... ok
+test_match_reordered_instances (test_cli.AuditTests.test_match_reordered_instances) ... ok
+test_missing (test_cli.AuditTests.test_missing) ... ok
+test_missing_field_rejected (test_cli.AuditTests.test_missing_field_rejected) ... ok
+test_missing_path (test_cli.AuditTests.test_missing_path) ... ok
+test_nested_instance_distinguishes_versions (test_cli.AuditTests.test_nested_instance_distinguishes_versions) ... ok
+test_no_declarations_is_neutral (test_cli.AuditTests.test_no_declarations_is_neutral) ... ok
+test_non_string_version (test_cli.AuditTests.test_non_string_version) ... ok
+test_non_utf8 (test_cli.AuditTests.test_non_utf8) ... ok
+test_nonempty_expected_empty_actual_fail (test_cli.AuditTests.test_nonempty_expected_empty_actual_fail) ... ok
+test_nonfinite_json (test_cli.AuditTests.test_nonfinite_json) ... ok
+test_output_no_package_labels_or_values (test_cli.AuditTests.test_output_no_package_labels_or_values) ... ok
+test_platform_context_mismatch (test_cli.AuditTests.test_platform_context_mismatch) ... ok
+test_profile_context_mismatch (test_cli.AuditTests.test_profile_context_mismatch) ... ok
+test_project_context_mismatch (test_cli.AuditTests.test_project_context_mismatch) ... ok
+test_request_not_range_evaluation (test_cli.AuditTests.test_request_not_range_evaluation) ... ok
+test_row_bound (test_cli.AuditTests.test_row_bound) ... ok
+test_size_bound (test_cli.AuditTests.test_size_bound) ... ok
+test_symlink_rejected (test_cli.AuditTests.test_symlink_rejected) ... ok
+test_synthetic_failure_exact_positions (test_cli.AuditTests.test_synthetic_failure_exact_positions) ... ok
+test_unexpected (test_cli.AuditTests.test_unexpected) ... ok
+test_unicode_control_token (test_cli.AuditTests.test_unicode_control_token) ... ok
+test_unicode_identity_exact_not_normalized (test_cli.AuditTests.test_unicode_identity_exact_not_normalized) ... ok
+test_unicode_whitespace_token (test_cli.AuditTests.test_unicode_whitespace_token) ... ok
+test_unknown_schema_rejected (test_cli.AuditTests.test_unknown_schema_rejected) ... ok
+test_unresolved_declaration (test_cli.AuditTests.test_unresolved_declaration) ... ok
+test_version_is_literal (test_cli.AuditTests.test_version_is_literal) ... ok
+test_whitespace_token (test_cli.AuditTests.test_whitespace_token) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 3.806s
+
+OK

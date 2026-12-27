@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dependency Lock Inventory Audit"
+  short_description: "Compare normalized lock and installed package evidence"
+  default_prompt: "Use $dependency-lock-inventory-audit to compare these normalized dependency inventories and explain evidence mismatches."

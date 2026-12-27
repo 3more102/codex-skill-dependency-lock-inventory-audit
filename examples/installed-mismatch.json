@@ -1,0 +1,28 @@
+{
+  "schema": "normalized-installed-v1",
+  "context": {
+    "project": "synthetic-demo",
+    "profile": "runtime",
+    "platform": "test-platform"
+  },
+  "entries": [
+    {
+      "ecosystem": "example",
+      "name": "alpha",
+      "instance": "root/alpha",
+      "version": "1.3.0"
+    },
+    {
+      "ecosystem": "example",
+      "name": "common",
+      "instance": "root/common",
+      "version": "3.0"
+    },
+    {
+      "ecosystem": "example",
+      "name": "surplus",
+      "instance": "root/surplus",
+      "version": "1"
+    }
+  ]
+}

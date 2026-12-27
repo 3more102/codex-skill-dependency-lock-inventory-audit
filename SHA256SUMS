@@ -1,0 +1,13 @@
+cd9774a48b8e00509a05baa0bba246f0b4159d4b345204fe81f830152a692841  ./.agents/skills/dependency-lock-inventory-audit/SKILL.md
+38ebc581c98cf3df05ea7705bc11d56a3c473fd58cde550df217e4a9e6ca83be  ./.agents/skills/dependency-lock-inventory-audit/agents/openai.yaml
+37ae75dfdbcb68773bfaebd323c8f8bd7a1bfda253ac761b56f68f83c133e56f  ./.agents/skills/dependency-lock-inventory-audit/references/schema.md
+ab78e6a80da7b02b7c52eac078dad27da18b62f2d5f847beba6cee1de4f2ab96  ./.agents/skills/dependency-lock-inventory-audit/scripts/audit.py
+6074b68ffcc6dee9935d1e10e070f72bff43173e747cf7d3cb23950d023d00e7  ./README.md
+10f43d3386aa36b8e23754a643ced00a6591ec036f1c894fbd7bd4341c753175  ./evidence/match.json
+88d10705cbcc5a498ba03da383f35a9095608bd784598c2d6e635f694c40b7d4  ./evidence/mismatch.json
+e90741c94d4327985d9416b227dfa4fe094891d28db16e922b1eb80fb9611366  ./evidence/native-tests.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/official-validator.txt
+5826909e7ad78a9272178f5330b1d0d93ba54de5c37054c0964335498f5fdec4  ./examples/installed-match.json
+cf679eaf262002088cc388116bb3a59fbd01d4f62c9a08061b17a9e7f4da7ad6  ./examples/installed-mismatch.json
+bbb411bae69e5bf120f5810db4de0e52e9c4c48dc0aec63b08f22390e6b1d4ba  ./examples/lock.json
+8a57e8423cde276e81d4a6c3bf47d040a793ed2e3465e20559a9cb5630509797  ./tests/test_cli.py

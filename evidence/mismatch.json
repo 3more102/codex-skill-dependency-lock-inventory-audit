@@ -1,0 +1,26 @@
+{
+  "context_match": true,
+  "declaration_rows": 1,
+  "declared_resolved_count": 1,
+  "duplicate_declarations": [],
+  "duplicate_installed_entries": [],
+  "duplicate_lock_entries": [],
+  "exact_version_matches": 1,
+  "installed_rows": 3,
+  "lock_rows": 3,
+  "missing_lock_rows": [
+    2
+  ],
+  "resolved_without_declaration_count": 2,
+  "status": "MISMATCH",
+  "unexpected_installed_rows": [
+    3
+  ],
+  "unresolved_declaration_rows": [],
+  "version_mismatch_pairs": [
+    [
+      1,
+      1
+    ]
+  ]
+}
